@@ -1,0 +1,13 @@
+app = "zodmate"
+primary_region = "lhr"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[processes]
+  app = "python -u bot.py"
+
+[[vm]]
+  memory = "1gb"
+  cpus = 1
+  cpu_kind = "shared"
